@@ -3,6 +3,8 @@ import os
 import re
 import xml.etree.ElementTree as ET
 
+import utils.transport
+import utils.session
 TAGS_FILE = "src/tags_plugin_name.hpp"
 KCFG_DIR = "src/contents/kcfg"
 OUTPUT_FILE = "src/contents/docs/database/plugins_properties.md"
